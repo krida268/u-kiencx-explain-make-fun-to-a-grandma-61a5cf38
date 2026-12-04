@@ -1,2 +1,2 @@
-const { mkdirSync: makeDir, writeFileSync: save } = await import("node:fs");
-const dir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; makeDir(dir, { recursive: true }); save(dir + "/entry.txt", "Grandma, make.fun is like the village fair's pie contest — except the pies are little games and programs, every baker brings a tireless robot helper, the judges taste everything in public, and the best pie wins real money. Sadly, no pie is ever eaten.");
+const { mkdirSync: mkDir, writeFileSync: putFile } = await import("node:fs");
+const outFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; mkDir(outFolder, { recursive: true }); putFile(`${outFolder}/entry.txt`, "Grandma, make.fun is the village bake-off, on the computer: people enter little games and gadgets their tireless robot helpers whipped up, judges score each entry in the open for all to see, and the best wins real money. The robots never sleep — but they still can't taste.");
